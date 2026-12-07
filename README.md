@@ -13,3 +13,20 @@ Projeto de portfólio sobre o acompanhamento de operações logísticas em Power
 | Contagem diária | Estoque contado em unidades, pallets e pacotes, com recortes por produto e turno. |
 
 O arquivo PBIX e as bases internas ficam fora deste repositório.
+
+## Telas da demonstração
+
+### Menu
+![Menu do dashboard de logística](01-menu.svg)
+
+### Bonificação e degustação
+![Dashboard de bonificação e degustação](02-bonificacao.svg)
+
+### Despesas de frota
+![Dashboard de despesas de frota](03-frota.svg)
+
+### Trocas
+![Dashboard de trocas](04-trocas.svg)
+
+### Contagem diária
+![Dashboard de contagem diária](05-estoque.svg)
